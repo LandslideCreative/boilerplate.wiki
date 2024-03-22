@@ -1,6 +1,4 @@
-## Starting a Project
-
-### Local Environment Setup
+## Local Environment Setup
 
 1. Set up local server space for _http://sitename.localhost_
     - Create _sitename_ folder
@@ -27,7 +25,7 @@
 11. Run `composer update` in the root of the project
 12. Add files to repo and push to newly created private remote GitHub repository
 
-### Wordpress Set-Up
+## Wordpress Set-Up
 1. Change to project theme
 2. Enable project plugin
 3. Sync ACF fields
